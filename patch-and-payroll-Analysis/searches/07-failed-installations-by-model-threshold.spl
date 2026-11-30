@@ -1,0 +1,4 @@
+index=patch_lab event_type=install_failed
+| lookup endpoint_inventory.csv host as extracted_host OUTPUT model
+| stats count as failed_installs by model
+| where failed_installs >= 5
