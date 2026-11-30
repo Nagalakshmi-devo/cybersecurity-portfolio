@@ -1,0 +1,10 @@
+index=patch_lab
+| eval event_type=lower(event_type), kb_id=upper(kb_id)
+| stats count(eval(source_system="payroll_client" AND event_type="payroll_error")) as payroll_errors
+        values(event_type) as event_types
+        values(kb_id) as installed_updates
+        values(user) as users
+        by extracted_host
+| where payroll_errors>0
+| rename extracted_host as endpoint
+| sort - payroll_errors
