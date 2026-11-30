@@ -28,9 +28,9 @@ My practical learning includes analyzing security events using Splunk, writing S
 
 My projects demonstrate practical learning and investigation using security-related datasets.
 
+- [Patch and Payroll Analysis | Splunk](patch-and-payroll-Analysis/)
 - Suspicious Login Investigation – Coming soon
 - Firewall Threat and Bandwidth Investigation – Coming soon
-- Patch and Payroll Analysis – Coming soon
 
 ## Career Goal
 
