@@ -1,0 +1,4 @@
+index=patch_lab source_system=payroll_client
+| eval event_type=lower(event_type)
+| stats count(eval(event_type="payroll_error")) as payroll_errors
+| where payroll_errors > 10
