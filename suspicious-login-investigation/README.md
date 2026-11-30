@@ -19,6 +19,18 @@ This project focuses on analyzing authentication logs to identify suspicious log
 - Created a login monitoring dashboard.
 - Configured scheduled alerts for suspicious activity.
 
+## Project Files
+
+- [Splunk Searches and Results](searches-and-results/suspicious-login-searches-and-results.md)
+- [Project Screenshots](screenshots/)
+
+## Screenshots
+
+The screenshots folder contains:
+- Lakeshore Login Watch dashboard
+- Password spray detection alert
+- Non-active account login detection alert
+
 ## Project Status
 
 Completed
