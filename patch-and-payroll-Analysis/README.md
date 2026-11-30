@@ -32,4 +32,28 @@ This project helped me practice SPL, analyze log data, investigate endpoint-rela
 
 ## Project Evidence
 
-Screenshots of the SPL searches, search results, dashboard, and alerts will be added to this repository.
+### SPL Searches and Results
+
+**Questions 5 and 6 – Patch Installation Analysis**
+
+![Questions 5 and 6](Screenshot%202026-11-23%20145727.png)
+
+**Question 7 – Failed Installations by Model**
+
+![Question 7](Screenshot%202026-11-23%20150428.png)
+
+**Question 8 – Payroll Error Analysis**
+
+![Question 8](Screenshot%202026-11-23%20153543.png)
+
+### Alerts
+
+**Question 11 – Splunk Alerts**
+
+![Question 11](Screenshot%202026-11-23%20145211.png)
+
+### Dashboards
+
+**Question 12 – Splunk Dashboards**
+
+![Question 12](Screenshot%202026-11-23%20144933.png)
