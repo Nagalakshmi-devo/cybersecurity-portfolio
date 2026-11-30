@@ -1,0 +1,3 @@
+index=patch_lab event_type=install_failed
+| eval event_type=lower(event_type)
+| stats count as failed_installs
