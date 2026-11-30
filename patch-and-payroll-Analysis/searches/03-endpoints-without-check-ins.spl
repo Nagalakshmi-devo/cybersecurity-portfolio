@@ -1,0 +1,9 @@
+| inputlookup endpoint_inventory.csv
+| search NOT [
+    search index=patch_lab source_system=patch_agent
+    | dedup extracted_host
+    | rename extracted_host as host
+    | fields host
+]
+| table host model department
+| sort host
