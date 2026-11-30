@@ -1,0 +1,3 @@
+index=patch_lab source_system=payroll_client
+| eval _time=strptime(timestamp,"%Y-%m-%d %H:%M:%S")
+| timechart span=15m count by event_type
